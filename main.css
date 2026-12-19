@@ -1,0 +1,603 @@
+h1{font-family: "Butterfly Kids", cursive;
+
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))
+}
+
+.bluestar{
+    display:flex;
+    position:absolute;
+    left:65%;
+    top: 5px;
+
+
+}
+.clickmetext{
+    position:absolute;
+    top:50%;
+    left:80px;
+    transform:translateY(-50%);
+    color:rgb(215, 223, 175);
+    font-family:monospace;
+    font-size:15px;
+    white-space:nowrap;
+}
+
+button{ 
+    background-color:rgb(215, 223, 175);
+    font-family:"Cedarville Cursive", cursive ;
+    color:rgb(58, 67, 110);
+    font-size: 50px;
+    position: absolute;
+    left: 40%;
+    top: 900px;
+    border-radius: 20%;
+    width: 310px;
+    height:100px;
+    z-index: -1000;   
+}
+.laufey1{
+    display:flex;
+    position:absolute;
+    left:80%;
+    top: 20%;
+
+}
+
+.laufey2{
+    display:flex;
+    position:absolute;
+    left:80%;
+    top: -10%
+}
+
+.laufey3{
+    display:flex;
+    position:absolute;
+    left:80%;
+    top: 880px;
+}
+
+/* star2 below */
+.star2{
+    position:absolute;
+    left:5%;
+    top: 30%;
+}
+
+.star2{
+    display:block;
+    transition: transform 0.3s ease;
+}
+
+.star2full{
+    position:absolute;
+    left:5%;
+    top:30%;
+}
+
+.star2:hover {
+  transform: scale(2.5);
+}
+
+.star2text{
+    position:absolute;
+    right:100%;
+    top:80px;
+    transform:translateY(-50%);
+    margin-right:-300px;
+    font-family:"Cedarville Cursive", cursive; 
+    color: rgb(215, 223, 175);
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+.star2text{
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.star2full:hover .star2text{
+    opacity:1;
+    visibility:visible;
+}
+
+.star2text span{
+    display:block;
+}
+
+
+/* star22 below */
+.star22{
+     position:absolute;
+    left:25%;
+    top: 60%;
+}
+
+.star22{
+    display:block;
+    transition: transform 0.3s ease;
+}
+
+.star22full{
+    position:absolute;
+    left:25%;
+    top:-930px;
+}
+
+.star22:hover {
+  transform: scale(2.5);
+}
+
+.star22text{
+    position:absolute;
+    right:110%;
+    top:80%;
+    transform:translateY(-50%);
+    margin-right:-300px;
+    font-family:"Cedarville Cursive", cursive; 
+    color: rgb(215, 223, 175);
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+
+.star22text{
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.star22full:hover .star22text{
+    opacity:1;
+    visibility:visible;
+}
+
+.star22text span{
+    display:block;
+}
+
+/* star1 below */
+.star1{
+    position:absolute;
+    left:25%;
+    top: 19%;
+}
+
+.star1{
+    display:block;
+    transition: transform 0.3s ease;
+}
+
+.star1full{
+    position:absolute;
+    left:25%;
+    top:19%;
+}
+
+.star1:hover {
+  transform: scale(2.5);
+}
+
+.star1text{
+    position:absolute;
+    right:100%;
+    top:90%;
+    transform:translateY(-50%);
+    margin-right:-300px;
+    font-family:"Cedarville Cursive", cursive; 
+    color: rgb(215, 223, 175);
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+.star1text{
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.star1full:hover .star1text{
+    opacity:1;
+    visibility:visible;
+}
+
+.star1text span{
+    display:block;
+}
+
+/*star3 below */
+.star3{
+    position:absolute;
+    left:87%;
+    top: 68%;
+}
+
+.star3{
+    display:block;
+    transition: transform 0.3s ease;
+}
+
+.star3full{
+    position:absolute;
+    left:87%;
+    top:68%;
+}
+
+.star3:hover {
+  transform: scale(2.5);
+}
+
+.star3text{
+    position:absolute;
+    right:100%;
+    top:50%;
+    transform:translateY(-50%);
+    margin-right:70px;
+    font-family:"Cedarville Cursive", cursive; 
+    color: rgb(215, 223, 175);
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+.star3text{
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.star3full:hover .star3text{
+    opacity:1;
+    visibility:visible;
+}
+
+.star3text span{
+    display:block;
+}
+
+
+
+  
+ /* star23 below */   
+
+.star23{
+    display:block;
+    transition: transform 0.3s ease;
+}
+
+.star23full{
+    position:absolute;
+    left:28%;
+    top:600px;
+}
+
+.star23:hover {
+  transform: scale(2.5);
+}
+
+.star23text{
+    position:absolute;
+    right:100%;
+    top:50%;
+    transform:translateY(-50%);
+    margin-right:70px;
+    font-family:"Cedarville Cursive", cursive; 
+    color: rgb(215, 223, 175);
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+.star23text{
+    opacity:0;
+    visibility:hidden;
+    transition:opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.star23full:hover .star23text{
+    opacity:1;
+    visibility:visible;
+}
+
+.star23text span{
+    display:block;
+}
+
+.star1full,
+.star2full,
+.star3full,
+.star22full,
+.star23full {
+    z-index:1;
+}
+
+.star-route {
+    position:fixed;
+    inset:0;
+    z-index:0;
+    width:100vw;
+    height:100vh;
+    overflow:visible;
+    pointer-events:none;
+}
+
+.star-route line {
+    stroke:rgb(215, 223, 175);
+    stroke-width:4;
+    stroke-linecap:round;
+    stroke-dasharray:3 10;
+    opacity:0;
+    transition:opacity 0.3s ease;
+}
+
+.star-route line.is-visible {
+    opacity:1;
+}
+
+.star1full.is-route-next img,
+.star2full.is-route-next img,
+.star3full.is-route-next img,
+.star22full.is-route-next img,
+.star23full.is-route-next img,
+.star1full:focus-visible img,
+.star2full:focus-visible img,
+.star3full:focus-visible img,
+.star22full:focus-visible img,
+.star23full:focus-visible img {
+    filter:drop-shadow(0 0 8px rgb(215, 223, 175));
+}
+
+body.light-mode .star-route line {
+    stroke:rgb(58, 67, 110);
+}
+
+body.light-mode .star1full.is-route-next img,
+body.light-mode .star2full.is-route-next img,
+body.light-mode .star3full.is-route-next img,
+body.light-mode .star22full.is-route-next img,
+body.light-mode .star23full.is-route-next img,
+body.light-mode .star1full:focus-visible img,
+body.light-mode .star2full:focus-visible img,
+body.light-mode .star3full:focus-visible img,
+body.light-mode .star22full:focus-visible img,
+body.light-mode .star23full:focus-visible img {
+    filter:drop-shadow(0 0 8px rgb(58, 67, 110));
+}
+
+.starmusic1{
+    position:absolute;
+    left:350px;
+    top: 770px;
+}
+
+
+
+.starmusic2{
+    position:absolute;
+    left:650px;
+    top:1090px;
+}
+
+.starmusic3{
+    position:absolute;
+    left: 320px;
+    top:1200px;
+}
+
+.song-preview {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+    margin-top:1400px;
+}
+
+.song-preview h3 {
+    color:rgb(135, 189, 210);
+    font-family:"Cedarville Cursive", cursive;
+    font-size:24px;
+    text-align:center;
+}
+
+.song-preview iframe {
+    width:min(660px, calc(100% - 32px));
+    height:175px;
+    border:0;
+}
+
+body.light-mode .song-preview h3 {
+    color:rgb(58, 67, 110);;
+}
+
+.albums{
+    display:grid;          
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+    margin-top:40px;      
+    margin-bottom:40px; 
+    left:40%;
+    justify-items:center;    
+}
+
+.albumtext{
+   
+    display:grid;          
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+    margin-top:30px;      
+    margin-bottom:40px; 
+    justify-items:center; 
+}
+.albumtext a{
+     color:rgb(135, 189, 210);
+     font-family:"Cedarville Cursive", cursive;
+}
+
+
+.border{
+    position:absolute;
+    left:50%;
+    top: 800px;
+}
+
+
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: monospace;
+  padding-bottom:100px;
+}
+
+body.light-mode {
+  background-color: rgb(151, 203, 224);
+}
+
+body.light-mode p,
+body.light-mode h2,
+body.light-mode .clickmetext,
+body.light-mode .star1text,
+body.light-mode .star2text,
+body.light-mode .star22text,
+body.light-mode .star23text,
+body.light-mode .star3text {
+  color: rgb(58, 67, 110) ;
+}
+
+body.light-mode h1,
+body.light-mode ul li a,
+body.light-mode ul li a:hover {
+  color: rgb(215, 223, 175) ;
+}
+
+body.light-mode .song-preview h3,
+body.light-mode .albumtext a {
+  color: rgb(116, 124, 124);
+}
+
+
+.theme-toggle {
+  position: fixed;
+  top: 37px;
+  left: 66%;
+  right: auto;
+  transform: translateX(-50%);
+  z-index: 1001;
+  width: auto;
+  height: auto;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  font-family: monospace;
+  font-size: 15px;
+}
+
+.ticketsbutton {
+  position: absolute;
+  top: 900px;
+  left: 40%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 310px;
+  height: 100px;
+  border: 0;
+  border-radius: 999px;
+  background-color: rgb(215, 223, 175);
+  color: rgb(58, 67, 110);
+  font-family: "Cedarville Cursive", cursive;
+  font-size: 50px;
+  line-height: normal;
+  text-decoration: none;
+}
+
+* {
+  cursor: url("bunnycursor1.png") 32 24, auto !important;
+}
+
+body.light-mode,
+body.light-mode * {
+  cursor: url("bunnycursor2.png") 32 24, auto !important;
+}
+
+ul {
+  position: fixed;
+  top: 7%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  z-index: 2;
+}
+
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  position: relative;
+  display: block;
+  text-transform: uppercase;
+  margin: 20px 0;
+  padding: 10px 20px;
+  text-decoration: none;
+  color:rgb(161, 220, 243);
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  transition: .5s;
+  z-index: 1;
+}
+
+ul li a:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-top: 2px solid rgb(161, 220, 243);
+  border-bottom: 2px solid  rgb(161, 220, 243);
+  transform: scaleY(2);
+  opacity: 0;
+  transition: .3s;
+}
+
+ul li a:after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(161, 220, 243);
+  transform: scale(0);
+  opacity: 0;
+  transition: .3s;
+  z-index: -1;
+}
+
+ul li a:hover {
+  color: #fff;
+}
+
+ul li a:hover:before {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+ul li a:hover:after {
+  transform: scaleY(1);
+  opacity: 1;
+}
